@@ -1,0 +1,6 @@
+{
+  "name": "Central Ar Condicionado",
+  "description": "Soluções em climatização residencial e comercial em Rio Verde e região. Projetos, VRF e VRV, instalação e manutenção.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
